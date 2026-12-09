@@ -25,7 +25,7 @@ let package = Package(
         .library(name: "GRDB", targets: ["GRDB"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/signalapp/sqlcipher", exact: "4.6.1-signal.1"),
+        .package(url: "https://github.com/signalapp/sqlcipher", exact: "4.21.0-signal.1"),
     ],
     targets: [
         .target(
